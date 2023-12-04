@@ -74,6 +74,7 @@ python -m Shield_NM_CT```
 Next time cd to src\Shield_NM_CT and run Shield_NM_CT is the only thing you will need to start the program. 
 On my hospital computer I needed to uninstall PyQt5 after installing all from requirements.txt as Spyder needed an older version. 
 If that is also the case for you:
+
 ```bash
 pip uninstall PyQt5
 ```
