@@ -4,15 +4,22 @@ WIKIDOC PDFONLY -->
 
 ## Loading a floor map
 <img src="https://github.com/EllenWasbo/Shield_NM_CT/blob/main/src/Shield_NM_CT/icons/floorPlan.png?raw=true" height="30px" /><br>
-By default a mesh-grid is loaded to the software. This can be used, but you may also load your floorplan  to easily draw your sources, walls and defined ares on top of this.
-The floorplan should be either a jpg or png image. Often you have a pdf for you floorplan, then take a print screen of the area of interest. If you know that you will need to change this image
+By default a mesh-grid is loaded to the software. This can be used, but you may also load your floor plan  to easily draw your sources, walls and defined ares on top of this.
+The floor plan should be either a jpg or png image. Often you have a pdf for you floorplan, then take a print screen of the area of interest. If you know that you will need to change this image
 later (as the room design plan changes), you should try to make notes on how you zoomed your pdf to have a matching image size (in number of pixels) next time. Rescaling and adjusting is currently not an option
 of Shield_NM_CT.
 
-## Scaling the floorplan
-To tell the software of the scale of the image you will need to draw a line on the floorplan and tell the actual length of that line in meters. Use the Scale tab. Mouse-click and drag to draw the line and press Return or the button 'Get scale coordinates...' to register the line as the scale line. Set the length.<br>
+## Scaling the floor plan
+To tell the software of the scale of the image you will need to draw a line on the floor plan and tell the actual length of that line in meters. Use the Scale tab. Mouse-click and drag to draw the line and press Return or the button 'Get scale coordinates...' to register the line as the scale line. Set the length. If the scale and lengt is not set, dose calculations can not be performed.<br>
 
 <img width="436" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/282db0f0-93f3-492f-a941-24ff5682eb2d">
+
+## Adding areas
+By default the occupancy factor is 1 for the floor plan. You may define (named) areas to reduce the occupancy factors in specific areas. Activate the Areas tab and define rectangles by mouse-click and drag. Press return or the button 'Get area as marked...' to add the marked area to the selected row int the table. Press + or the button '+' to add a new area to the table. Adjust the occupancy factors according to the type of room/area.
+
+<img width="806" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/d6c63719-edd2-4b5b-8f69-49c02ca165fa">
+
+For the floor above and below the occupancy factor cannot be changed from 1.
 
 ## Adding NM sources
 
