@@ -17,3 +17,10 @@ Return or the 'Get positions' button to register the line end points as the scal
 ## Adding CT sources
 
 ## Adding other kV sources
+
+## Saving and loading data as project
+After adding data, these can be saved as a project as files in a project folder. The folder will contain the tables of areas, walls and sources as .csv files together with the floorplan image and general values (number of workdays to sum, floor heights and materials between floors) saved as a .yaml file.
+
+Later these files can be loaded as a project by selecting the project folder.
+
+If you have used the IDL version of this software and saved project as .dat file, this .dat file can be imported from the File menu.
