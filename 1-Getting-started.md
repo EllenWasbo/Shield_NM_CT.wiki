@@ -69,7 +69,8 @@ Now go back to the folder above src and then to the src/Shield_NM_CT folder.
 ```bash
 cd ..
 cd src\Shield_NM_CT
-python -m Shield_NM_CT```
+python -m Shield_NM_CT
+```
 
 Next time cd to src\Shield_NM_CT and run Shield_NM_CT is the only thing you will need to start the program. 
 On my hospital computer I needed to uninstall PyQt5 after installing all from requirements.txt as Spyder needed an older version. 
