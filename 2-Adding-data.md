@@ -3,7 +3,7 @@
 WIKIDOC PDFONLY -->
 
 ## Loading a floor map
-By default a mesh-grid is loaded to the software. This can be used, but you may also load your floorplan to easily draw your sources, walls and defined ares on top of this.
+By default a mesh-grid is loaded to the software. This can be used, but you would may also load your floorplan <img src="https://github.com/EllenWasbo/Shield_NM_CT/blob/main/src/Shield_NM_CT/icons/floorplan.png?raw=true" height="30px" /> to easily draw your sources, walls and defined ares on top of this.
 The floorplan should be either a jpg or png image. Often you have a pdf for you floorplan, then take a print screen of the area of interest. If you know that you will need to change this image
 later (as the room design plan changes), you should try to make notes on how you zoomed your pdf to have a matching image size (in number of pixels) next time. Rescaling and adjusting is currently not an option
 of Shield_NM_CT.
