@@ -10,7 +10,7 @@ later (as the room design plan changes), you should try to make notes on how you
 of Shield_NM_CT.
 
 ## Scaling the floorplan
-To tell the software of the scale of the image you will need to draw a line on the floorplan and tell the actual length of that line in meters. Use the Scale tab. Mouse-click and drag to draw the line and press Return or the button 'Get scale coordinates...' to register the line as the scale line. Set the length.
+To tell the software of the scale of the image you will need to draw a line on the floorplan and tell the actual length of that line in meters. Use the Scale tab. Mouse-click and drag to draw the line and press Return or the button 'Get scale coordinates...' to register the line as the scale line. Set the length.<br>
 <img width="436" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/282db0f0-93f3-492f-a941-24ff5682eb2d">
 
 ## Adding NM sources
