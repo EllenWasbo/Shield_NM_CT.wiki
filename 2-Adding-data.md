@@ -15,11 +15,20 @@ To tell the software of the scale of the image you will need to draw a line on t
 <img width="436" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/282db0f0-93f3-492f-a941-24ff5682eb2d">
 
 ## Adding areas
-By default the occupancy factor is 1 for the floor plan. You may define (named) areas to reduce the occupancy factors in specific areas. Activate the Areas tab and define rectangles by mouse-click and drag. Press return or the button 'Get area as marked...' to add the marked area to the selected row int the table. Press + or the button '+' to add a new area to the table. Adjust the occupancy factors according to the type of room/area.
+By default the occupancy factor is 1 for the floor plan. You may define (named) areas to reduce the occupancy factors in specific areas. Activate the Areas tab and define rectangles by mouse-click and drag. Press return or the button 'Get area as marked...' to add the marked coordinates to the selected row in the table. Press + or the button '+' to add a new area to the table. Adjust the occupancy factors according to the type of room/area.
+To edit the area you may pick the area from the floor map and drag the squared handles to adjust the area.
 
 <img width="806" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/d6c63719-edd2-4b5b-8f69-49c02ca165fa">
 
 For the floor above and below the occupancy factor cannot be changed from 1.
+
+## Adding walls
+Add walls with specific shielding materials and thickess to the floor plan by mouse-click and drag lines while in the Walls tab. Press return or the button 'Get wall coordinates...' to add the wall coordinates to the selected row of the walls table. By default Lead and Concrete are available materials. You may add more materials and shielding properties in the Settings manager <img src="https://github.com/EllenWasbo/Shield_NM_CT/blob/main/src/Shield_NM_CT/icons/gears.png?raw=true" height="30px" />.
+
+If the Rectify option is checked the wall will be forced to be horizontal or vertical.
+To edit the wall you may pick the wall from the floor map and drag the squared handles to adjust the wall.
+
+<img width="879" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/783b7c4e-2b68-423b-a43b-782c17b71071">
 
 ## Adding NM sources
 
