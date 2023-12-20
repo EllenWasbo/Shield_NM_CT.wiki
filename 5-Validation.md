@@ -37,4 +37,6 @@ Calculation point 'top' should be the same as calculation point 'left' * 0.7873 
 Calculation point 'bottom' should be the same as calculation point 'left' * 0.0904 = 8.15 mSv * 0.0904 = 0.737 mSv<br>
 These calculations fits with the calculations shown above.
 
+Calculation of distances stops at 0.1 m (to avoid dividing by zero). The calculation point at center is thus 1/(0.1^2) = 100 times the values found at 1m.
+
 
