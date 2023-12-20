@@ -14,12 +14,14 @@ The source is a point source of F-18 of 100 MBq arriving this location 1 hour la
 <img width="356" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/e153720c-92b2-42bf-bd3c-26fbf9212831">
 
 Maximum doserate (uSv/h) 1m from this location without shielding (calculation point 'left'):<br>
-`= gamma ray constand (uSv/h per MBq @ 1m) * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`<br>
+`= gamma ray constant (uSv/h per MBq @ 1m) * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`<br>
 `= 0.143 * 100 * exp(-ln(2)*1/1.83) * 1 / 1^2`<br>
 `= 9.79 uSv/h`
 
+If the source was marked with 'in patient', the gamma ray constant would be replaced by the gamma ray constant from patient (0.092 uSv/h per MBq @ 1m for F-18).
+
 and dose in mSv over the 1000 workdays (calculation point 'left'):<br>
-`= 0.001 (mSv/uSv) * occupancy factor * workdays * # pr workday * gamma ray constand (uSv/h per MBq @ 1m) * activity at t1 (MBq) * integral over the duration * transmission / distance (m) ^2`<br>
+`= 0.001 (mSv/uSv) * occupancy factor * workdays * # pr workday * gamma ray constant (uSv/h per MBq @ 1m) * activity at t1 (MBq) * integral over the duration * transmission / distance (m) ^2`<br>
 = 0.001 * 1 * 1000 * 1 * 0.143 * [100 * exp(-ln(2)*t1/1.83))] * [~~duration~~ * 1.83/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/1.83] ] * 1 / 1^2<br>
 `= 8.15 mSv`
 
