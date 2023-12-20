@@ -15,7 +15,7 @@ Maximum doserate (uSv/h) 1m from this location without shielding:<br>
 
 and dose in mSv over the 1000 workdays:<br>
 `= 0.001 (mSv/uSv) * occupancy factor * workdays * # pr workday * gamma ray constand (uSv/h per MBq @ 1m) * activity at t1 (MBq) * integral over the duration * transmission / distance (m) ^2`<br>
-`= 0.001 * 1 * 1000 * 1 * 0.143 * [100 * exp(-ln(2)*t1/1.83))] * [~~duration~~ * 1.83/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/1.83] ] * 1 / 1^2`<br>
+= 0.001 * 1 * 1000 * 1 * 0.143 * [100 * exp(-ln(2)*t1/1.83))] * [~~duration~~ * 1.83/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/1.83] ] * 1 / 1^2<br>
 `= 8.15 mSv`
 
 
