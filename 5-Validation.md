@@ -10,7 +10,7 @@ Calculations are based on the formalism described in [AAPM TG108](https://aapm.o
 
 The source is a point source of F-18 of 100 MBq arriving this location 1 hour later and staying for 1 hour. This happens once pr workday for 1000 workdays.
 
-<img width="300" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/232ba656-d18c-46f3-9faf-7271d7a607f5">
+<img alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/23ce4331-1238-4e24-ba6c-b445a16ea7ab">
 
 Maximum doserate (uSv/h) 1m from this location without shielding:<br>
 `= gamma ray constand (uSv/h per MBq @ 1m) * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`<br>
