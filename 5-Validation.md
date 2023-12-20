@@ -25,4 +25,8 @@ and dose in mSv over the 1000 workdays (calculation point 'left'):<br>
 
 The calculation point 'right' have the same conditions except having a occupation factor of 0.1. The maximum doserate is the same, but the dose in mSv over the specified number of workdays are affected by the occupancy factor and thus the dose is one tenth of the dose in calculation point 'left'.
 
+Calculation points at 2 m left and right are reduced to 1/4 by the inverse square law compared to the same at 1m.
+
+Behind the lead and concrete wall the transmission factor is less than 1, calculated using the [Archer model](https://pubmed.ncbi.nlm.nih.gov/6853171/) (also described in AAPM TG 108) if alpha, beta and gamma is given for the isotope/material combination (Settings - Shield data). Alpha, beta and gamma are given for F-18, but for the other isotopes the model proposed in [CNSC Radionuclide Information Booklet (2023)](https://nuclearsafety.gc.ca/pubs_catalogue/uploads/radionuclide-information-booklet-2022-eng.pdf) using the first and second half and tenth value layers (HVL1, HVL2, TVL1, TVL2). In short; HVL1 is used for shielding with thickness less than HVL1, HVL2 is used after HVL1 if thickness is less than TVL1, TVL2 is used after TVL1 if thickness is larger than TVL1.
+
 
