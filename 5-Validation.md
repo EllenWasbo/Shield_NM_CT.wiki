@@ -6,6 +6,8 @@ WIKIDOC PDFONLY -->
 From the test folder you may find the 'Simple project' with one isotope placed on a simple map with a lead and a concrete wall. Calculation points are added to test different simplified conditions.
 This is used for validation when releasing new versions to assure that the calculations are still correct. You may also use this to validate your own added or edited configuration settings.
 
+Calculations are based on the formalism described in [AAPM TG108](https://aapm.onlinelibrary.wiley.com/doi/epdf/10.1118/1.2135911).
+
 The source is a point source of F-18 of 100 MBq arriving this location 1 hour later and staying for 1 hour. This happens once pr workday for 1000 workdays.
 
 Maximum doserate (uSv/h) 1m from this location without shielding:<br>
