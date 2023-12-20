@@ -31,7 +31,7 @@ Calculation points at 2 m left and right are reduced to 1/4 by the inverse squar
 
 Behind the lead and concrete wall the transmission factor is less than 1, calculated using the [Archer model](https://pubmed.ncbi.nlm.nih.gov/6853171/) (also described in AAPM TG 108) if alpha, beta and gamma is given for the isotope/material combination (Settings - Shield data). Alpha, beta and gamma are given for F-18, but for the other isotopes the model proposed in [CNSC Radionuclide Information Booklet (2023)](https://nuclearsafety.gc.ca/pubs_catalogue/uploads/radionuclide-information-booklet-2022-eng.pdf) using the first and second half and tenth value layers (HVL1, HVL2, TVL1, TVL2). In short; HVL1 is used for shielding with thickness less than HVL1, HVL2 is used after HVL1 if thickness is less than TVL1, TVL2 is used after TVL1 if thickness is larger than TVL1.
 
-For F18, using the Archer model, AAPM TG 108 table IV shows the transmission factors for given thicknesses of lead and concrete.<br>
+For F18 the Archer model is used for lead and concrete. For the purpose of validating we find transmission factors from AAPM TG 108 table IV:<br>
 Transmission through 2mm lead = 0.7873<br>
 Transmission through 20 cm concrete = 0.0904<br>
 
