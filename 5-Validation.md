@@ -8,7 +8,7 @@ This is used for validation when releasing new versions to assure that the calcu
 
 Calculations are based on the formalism described in [AAPM TG108](https://aapm.onlinelibrary.wiley.com/doi/epdf/10.1118/1.2135911).
 
-The source is a point source of F-18 of 100 MBq arriving this location 1 hour later and staying for 1 hour. This happens once pr workday for 1000 workdays.
+The source is a point source of F-18 of 100 MBq arriving this location 1 hour later and staying for 1 hour. This happens once pr workday for 1000 workdays. The occupation factor for the blue area is set to 0.1.
 
 <img alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/23ce4331-1238-4e24-ba6c-b445a16ea7ab">
 <img width="356" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/e153720c-92b2-42bf-bd3c-26fbf9212831">
