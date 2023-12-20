@@ -8,13 +8,15 @@ This is used for validation when releasing new versions to assure that the calcu
 
 The source is a point source of F-18 of 100 MBq arriving this location 1 hour later and staying for 1 hour. This happens once pr workday for 1000 workdays.
 
-Maximum doserate (uSv/h) 1m from this location without shielding is:<br>
-`gamma ray constand (uSv/h per MBq @ 1m) * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`<br>
-`0.143 * 100 * exp(-ln(2)*1/1.83) * 1 / 1^2 = 9,79 uSv/h`
+Maximum doserate (uSv/h) 1m from this location without shielding:<br>
+`= gamma ray constand (uSv/h per MBq @ 1m) * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`<br>
+`= 0.143 * 100 * exp(-ln(2)*1/1.83) * 1 / 1^2`<br>
+`= 9.79 uSv/h`
 
-and dose in mSv over the 1000 workdays is:
-0.001 (mSv/uSv) * occupancy factor * workdays * # pr workday * gamma ray constand (uSv/h per MBq @ 1m) * activity at t1 (MBq) * integral over the duration * transmission / distance (m) ^2
-0.001 * 1 * 1000 * 1 * 0.143 * (100 * exp(-ln(2)*t1/1.83)) * duration/(ln(2)*1.83) * [1 - exp(-ln(2)*duration/1.83] * 1 / 1^2
+and dose in mSv over the 1000 workdays:<br>
+`= 0.001 (mSv/uSv) * occupancy factor * workdays * # pr workday * gamma ray constand (uSv/h per MBq @ 1m) * activity at t1 (MBq) * integral over the duration * transmission / distance (m) ^2`<br>
+`= 0.001 * 1 * 1000 * 1 * 0.143 * [100 * exp(-ln(2)*t1/1.83))] * [~~duration~~ * 1.83/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/1.83] ] * 1 / 1^2`<br>
+`= 8.15 mSv`
 
 
 
