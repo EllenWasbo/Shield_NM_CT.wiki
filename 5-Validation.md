@@ -8,8 +8,8 @@ This is used for validation when releasing new versions to assure that the calcu
 
 The source is a point source of F-18 of 100 MBq arriving this location 1 hour later and staying for 1 hour. This happens once pr workday for 1000 workdays.
 
-Maximum doserate (uSv/h) 1m from this location without shielding is:
-`gamma ray constand (uSv/h per MBq @ 1m) * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`
+Maximum doserate (uSv/h) 1m from this location without shielding is:<br>
+`gamma ray constand (uSv/h per MBq @ 1m) * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`<br>
 `0.143 * 100 * exp(-ln(2)*1/1.83) * 1 / 1^2 = 9,79 uSv/h`
 
 and dose in mSv over the 1000 workdays is:
