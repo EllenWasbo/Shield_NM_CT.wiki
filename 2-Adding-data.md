@@ -31,10 +31,17 @@ To edit the wall you may pick the wall from the floor map and drag the squared h
 <img width="879" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/783b7c4e-2b68-423b-a43b-782c17b71071">
 
 ## Adding NM sources
+Add radioactive sources at specific positions. Mouse-click while in the NM sources tab and press return or the button 'Get source coordinates...' to add the source coordinates to the selected row of the source table.
+If 'in patient' is checked the gamma ray constant specified for patient will be used. Edit and add sources in Settings - isotopes. All sources will be treated as point sources, but you may distribute the activity over more than one point to simulate the length of the patient within a scanner or in bed.
+Specify an initial activity, the time till the source/patient reaches this position and how long the source/patiens stays here.
 
 ## Adding CT sources
+Add CT sources at specific positions. Mouse-click while in the CT sources tab and press return or the button 'Get source coordinates...' to add the source coordinates to the selected row of the source table.
+kV-source properties define the shielding properties (Settings-Shield data) and the Scatter factors define the scatter properties (Settings-CT scatter maps). The scatter factors are defined as uGy per a specific workload unit. The workload unit is specified in the scatter properties and will show in the table.
+To combine scatter properties for different type of procedures (e.g. body or head) you may place more than one CT source at the same position and specify workload.
 
 ## Adding other kV sources
+For kV sources with isotropic scatter factors defined (could be e.g. CBCTs) specify uGy/procedure at 1m. Mouse-click and press return or the button 'Get source coordinates...' to add the source coordinates to the selected row of the source table.
 
 ## Saving and loading data as project
 After adding data, these can be saved as a project as files in a project folder. The folder will contain the tables of areas, walls and sources as .csv files together with the floorplan image and general values (number of workdays to sum, floor heights and materials between floors) saved as a .yaml file.
