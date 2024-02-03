@@ -19,19 +19,20 @@ From [Code](https://github.com/EllenWasbo/Shield_NM_CT) press the Code button an
 ## Run the python code in dedicated virtual environment
 This is how I prefer running the code. If you are not allowed to create a virtual environment or have other issues with this option due to restrictions on your hospital computer - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
 
-If using PyCharm start a new virtual environment. If using Anaconda, create and activate a new virtual environment by starting the cmd.exe and:
+If using PyCharm start a new project / virtual environment. If running the conde cmd.exe in Anaconda, create and activate a new virtual environment:
 
 ```bash
 conda create --name vShield python=3.9.7
 conda activate vShield
 ```
 
-Go to the folder above the folder called 'src'.
+Now when you have an active virtual environment:
 ```bash
 cd <to the folder above folder src>
 ```
 
-Now, if you are planning to use Spyder (editor/developing tool for Python) you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src to avoid messing with Spyder. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
+Note before the next step: If you are planning to use Spyder (editor/developing tool for Python) you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src to avoid messing with Spyder. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
+
 ```bash
 pip install -e .
 ```
