@@ -31,7 +31,7 @@ Go to the folder above the folder called 'src'.
 cd <to the folder above folder src>
 ```
 
-Now, if you are using Spyder you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
+Now, if you are planning to use Spyder (editor/developing tool for Python) you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src to avoid messing with Spyder. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
 ```bash
 pip install -e .
 ```
@@ -42,14 +42,14 @@ To run the application:
 ```bash
 python -m Shield_NM_CT.Shield_NM_CT
 ```
-If you did remove PyQt5, and you get errors about the program not finding modules PyQt... Rerun the install with the PyQt5 and matplotlib back in place for setup.cfg (copy from the original file).
+If you did remove PyQt5 from setup.cfg above and you get errors about the program not finding modules PyQt... Rerun the install with the PyQt5 and matplotlib back in place for setup.cfg (copy from the original file).
 
-The next time you want to start the program you can run this in the cmd.exe:
+The next time you want to start the program from Anaconda cmd.exe you can run this code:
  ```bash
 conda activate vShield
 python -m Shield_NM_CT.Shield_NM_CT
 ```
-For simplify updates to later versions you could copy the contents of src\Shield_NM_CT to C:\users\<username>\anaconda3\Lib\Shield_NM_CT and just replace this folder with new versions. 
+If using PyCharm the last line will do.
 
 ## Run the python code without dedicated virtual environment
 If you run other Python programs than imageQC, please make sure that the required python packages (requirements.txt) are not in conflict with your other
