@@ -45,12 +45,11 @@ python -m Shield_NM_CT.Shield_NM_CT
 ```
 If you did remove PyQt5 from setup.cfg above and you get errors about the program not finding modules PyQt... Rerun the install with the PyQt5 and matplotlib back in place for setup.cfg (copy from the original file).
 
-The next time you want to start the program from Anaconda cmd.exe you can run this code:
+If running the code from cmd.exe in Anaconda you will need to activate the virtual environment if the cmd.exe window has been closed:
  ```bash
 conda activate vShield
 python -m Shield_NM_CT.Shield_NM_CT
 ```
-If using PyCharm the last line will do.
 
 ## Run the python code without dedicated virtual environment
 If you run other Python programs than imageQC, please make sure that the required python packages (requirements.txt) are not in conflict with your other
