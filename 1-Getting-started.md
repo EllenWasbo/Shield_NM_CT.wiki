@@ -19,14 +19,19 @@ From [Code](https://github.com/EllenWasbo/Shield_NM_CT) press the Code button an
 ## Run the python code in dedicated virtual environment
 This is how I prefer running the code. If you are not allowed to create a virtual environment or have other issues with this option due to restrictions on your hospital computer - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
 
-If using Anaconda start the cmd.exe Prompt:
+If using PyCharm start a new virtual environment. If using Anaconda, create and activate a new virtual environment by starting the cmd.exe and:
 
 ```bash
 conda create --name vShield python=3.9.7
 conda activate vShield
+```
+
+Go to the folder above the folder called 'src'.
+```bash
 cd <to the folder above folder src>
 ```
-Now, if you have Anaconda and Spyder you should delete the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
+
+Now, if you are using Spyder you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
 ```bash
 pip install -e .
 ```
@@ -37,6 +42,8 @@ To run the application:
 ```bash
 python -m Shield_NM_CT.Shield_NM_CT
 ```
+If you did remove PyQt5, and you get errors about the program not finding modules PyQt... Rerun the install with the PyQt5 and matplotlib back in place for setup.cfg (copy from the original file).
+
 The next time you want to start the program you can run this in the cmd.exe:
  ```bash
 conda activate vShield
