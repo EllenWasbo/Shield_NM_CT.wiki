@@ -22,7 +22,7 @@ If the source was marked with 'in patient', the gamma ray constant would be repl
 
 and dose in mSv over the 1000 workdays (calculation point 'left'):<br>
 `= 0.001 (mSv/uSv) * occupancy factor * workdays * # pr workday * gamma ray constant (uSv/h per MBq @ 1m) * activity at t1 (MBq) * integral over the duration * transmission / distance (m) ^2`<br>
-= 0.001 * 1 * 1000 * 1 * 0.143 * [100 * exp(-ln(2)*t1/1.83))] * [~~duration~~ * 1.83/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/1.83] ] * 1 / 1^2<br>
+`= 0.001 * 1 * 1000 * 1 * 0.143 * [100 * exp(-ln(2)*t1/1.83))] * [~~duration~~ * 1.83/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/1.83] ] * 1 / 1^2`<br>
 `= 8.15 mSv`
 
 The calculation point 'right' have the same conditions except having a occupation factor of 0.1. The maximum doserate is the same, but the dose in mSv over the specified number of workdays are affected by the occupancy factor and thus the dose is one tenth of the dose in calculation point 'left'.
@@ -53,17 +53,17 @@ Maximum doserate (uSv/h) 1m from this location without shielding (calculation po
 
 and dose in mSv over the 1000 workdays (calculation point 'left'):<br>
 `= 0.001 (mSv/uSv) * occupancy factor * workdays * # pr workday * gamma ray constant (uSv/h per MBq @ 1m) * activity at t1 (MBq) * integral over the duration * transmission / distance (m) ^2`<br>
-= 0.001 * 1 * 1000 * 1 * 0.0195 * [100 * exp(-ln(2)*t1/6.01))] * [~~duration~~ * 6.01/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/6.01] ] * 1 / 1^2<br>
+`= 0.001 * 1 * 1000 * 1 * 0.0195 * [100 * exp(-ln(2)*t1/6.01))] * [~~duration~~ * 6.01/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/6.01] ] * 1 / 1^2`<br>
 `= 1.30 mSv`
 
 Behind the lead and concrete wall the transmission factor is less than 1, calculated using the model proposed in [CNSC Radionuclide Information Booklet (2023)](https://nuclearsafety.gc.ca/pubs_catalogue/uploads/radionuclide-information-booklet-2022-eng.pdf) using the first and second half and tenth value layers (HVL1, HVL2, TVL1, TVL2). In short; HVL1 is used for shielding with thickness less than HVL1, HVL2 is used after HVL1 if thickness is less than TVL1, TVL2 is used after TVL1 if thickness is larger than TVL1.
 
 From the booklet:<br>
 Lead: 1st HVL = 0.4, 2nd HVL = 0.3, 1st TVL = 1.1, 2nd TVL = 1.0<br>
-Transmission through t = 2mm lead = 0.1 * 10 ^-[t-TVL1]/TVL2) = 0.0126<br>
+Transmission through t = 2mm lead `= 0.1 * 10 ^-[t-TVL1]/TVL2) = 0.0126`<br>
 Concrete: 1st HVL = 84.3, 2nd HVL = 30.5, 1st TVL = 151.0, 2nd TVL = 83.2<br>
-Transmission through 200 mm concrete = 0.0258<br>
+Transmission through 200 mm concrete `= 0.0258`<br>
 
-Calculation point 'top' should be the same as calculation point 'left' * 0.0126 = 1.30 mSv * 0.0126 = 0.016 mSv<br>
-Calculation point 'bottom' should be the same as calculation point 'left' * 0.0904 = 8.15 mSv * 0.0904 = 0.033 mSv<br>
+Calculation point 'top' should be the same as calculation `point 'left' * 0.0126 = 1.30 mSv * 0.0126 = 0.016 mSv`<br>
+Calculation point 'bottom' should be the same as calculation `point 'left' * 0.0904 = 8.15 mSv * 0.0904 = 0.033 mSv`<br>
 These calculations fits with the calculations shown above.
