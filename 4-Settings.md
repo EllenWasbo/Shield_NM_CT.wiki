@@ -12,7 +12,7 @@ The settings is saved in user_perferences.yaml (can be opened in any text editor
 If Shield_NM_CR cannot find user preferences in AppData or Temp you will be asked to generate a new user preferences file and link to the config folder.
 
 ## Global settings (Config folder)
-While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully...).
+While editing the default settings, changes will be saved to .yaml files in the Config folder.
 
 ### Isotopes
 All isotopes to be used for calculations need to be defined in Settings - Isotopes.
@@ -27,6 +27,8 @@ For Lu-177 the gamma ray constants are found from [Bellamy et al (2022)](https:/
 ### CT scatter models
 The CT scatter models are based on [Wallace et al (2012)](https://pubmed.ncbi.nlm.nih.gov/22327169/) and the suggested models Body and Head are included.
 
+<img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/bf45648a-5afc-4eda-9363-18cc4fa27565">
+
 In addition there is an option to soften the border between the rear/front and the side of the gantry for a specified 
 range (in degrees).
 
@@ -38,6 +40,8 @@ where
 * A = the specified angle where flattening should start/stop
 * P = the flattening power
 
+<img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/bfdd2d78-da11-4132-b5f4-1432797fbf9a">
+
 ### Materials
 Before defining shielding properties for different materials the material have to be defined by name.<br> 
 Some visual settings can also be defined: 
@@ -46,14 +50,20 @@ Some visual settings can also be defined:
 
 Showing the true thickness makes little sence when using very thin materials (typically a few mm of lead). The line thickness will never be less than the line thickness defined for general annotations.
 
+<img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/24445cf9-f9e7-4f26-8558-f0469cea0a8d">
+
 ### Shield data
 For each combination of shielding material and source type information on how to calculate the transmission should be given either by the Archer equation or by half and tenth value layers. The Archer equation will be used if the alpha, beta and gamma values are set. Else first and second half and tenth value layers will be used according to the method described in the Canadian [Radionuclide Information Booklet (2023)](https://nuclearsafety.gc.ca/pubs_catalogue/uploads/radionuclide-information-booklet-2022-eng.pdf).
 By default alpha, beta, gamma are defined for F-18 according to [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107) and for CT spectrums of 120 and 140 kVp according to NCRP 149.
+
+<img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/469c3782-bffd-4b5e-aa61-cc395d1df8d9">
 
 ### Color settings
 To visual illustration of areas within or outside tolerance values for total dose and doserate the colormaps can be set.
 By default the settings are set according to Norwegian legislation where the dose should be within 1.0 mSv/year 
 for radiation workers and within 0.25 mSv/year for the general public. 0.5 mSv/year is included to better show the grading in between these limits.
 Default number of days to calculate is also 230, which correspond to number of working days per year as the dose limits are given per year. 
+
+<img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/f90d1b7b-0b2a-4605-a770-c821cb265efc">
 
 Norwegian legislation also demand doserates lower than 7.5 uSv/h outside the room where a source is positioned. Some vendors recommend maximum 1 uSv/h above natural background for equipments like PET and gamma camera. This is why the default colorchanges for maximum doserate calulations are set to these two values.
