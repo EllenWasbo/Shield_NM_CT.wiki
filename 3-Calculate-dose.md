@@ -31,3 +31,4 @@ To smooth the border between front/rear scatter factors and the factors shielded
 As can be seen in the paper by Wallace et al, the spherical model at front and rear may overestimate the scatter factors. To account for this there is given an option to "flatten" the values in a specified sector. This is used to estimate a fit for the scatter factors given
 
 ## Calculating dose from other kV sources
+The calculations of kV sources with isotropic dose distribution will be similar to calculating CT dose except for a simple spherical model of the scattered radiation.
