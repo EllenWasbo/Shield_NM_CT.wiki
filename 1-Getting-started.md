@@ -10,8 +10,8 @@ WIKIDOC PDFONLY -->
 
 ## Exe file
 
-It is recommended to run the Python version to better report errors, but if that is not an option or too unfamiliar to you, please feel free to use the exe version. The exe version will not be updated as frequently as the Python version so that would be another drawback to consider.
-Coming..... first exe version not generated yet...
+It is recommended to run the Python version to better report errors, but if that is not an option or too unfamiliar to you, please feel free to use the exe version. The exe version will not be updated as frequently as the Python version so that would be another drawback to consider.<br>
+...link...
 
 ## Install the python package
 From [Code](https://github.com/EllenWasbo/Shield_NM_CT) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
@@ -22,7 +22,7 @@ This is how I prefer running the code. If you are not allowed to create a virtua
 If using PyCharm start a new project / virtual environment. If running the conde cmd.exe in Anaconda, create and activate a new virtual environment:
 
 ```bash
-conda create --name vShield python=3.9.7
+conda create --name vShield
 conda activate vShield
 ```
 
