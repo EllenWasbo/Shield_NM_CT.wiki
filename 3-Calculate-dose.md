@@ -13,6 +13,7 @@ Next - for each source, calculating the shielding for each wall (if same floor):
 * finding the sector affected by the wall
 * calculating transmission factor for the affected sector
 * the user may choose that material thickness should be corrected geomatrically to account for reduced transmission when oblique paths throught the wall (NB - might underestimate for scattered radiation taking another shorter path through the  wall).
+
 If calculating dose for the floor above or below the walls are ignored, using the material and thickness for the floor separation.
 
 All doses will be corrected by the inverse square law by finding the distance to the source for each pixel.<br>
