@@ -59,9 +59,9 @@ and dose in mSv over the 1000 workdays (calculation point 'left'):<br>
 Behind the lead and concrete wall the transmission factor is less than 1, calculated using the model proposed in [CNSC Radionuclide Information Booklet (2023)](https://nuclearsafety.gc.ca/pubs_catalogue/uploads/radionuclide-information-booklet-2022-eng.pdf) using the first and second half and tenth value layers (HVL1, HVL2, TVL1, TVL2). In short; HVL1 is used for shielding with thickness less than HVL1, HVL2 is used after HVL1 if thickness is less than TVL1, TVL2 is used after TVL1 if thickness is larger than TVL1.
 
 From the booklet:<br>
-Lead: 1st HVL = 0.4, 2nd HVL = 0.3, 1st TVL = 1.1, 2nd TVL = 1.0
+Lead: 1st HVL = 0.4, 2nd HVL = 0.3, 1st TVL = 1.1, 2nd TVL = 1.0<br>
 Transmission through t = 2mm lead = 0.1 * 10 ^-[t-TVL1]/TVL2) = 0.0126<br>
-Concrete: 1st HVL = 84.3, 2nd HVL = 30.5, 1st TVL = 151.0, 2nd TVL = 83.2
+Concrete: 1st HVL = 84.3, 2nd HVL = 30.5, 1st TVL = 151.0, 2nd TVL = 83.2<br>
 Transmission through 200 mm concrete = 0.0258<br>
 
 Calculation point 'top' should be the same as calculation point 'left' * 0.0126 = 1.30 mSv * 0.0126 = 0.016 mSv<br>
