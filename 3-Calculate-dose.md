@@ -16,7 +16,7 @@ Next - for each source, calculating the shielding for each wall (if same floor):
 
 If calculating dose for the floor above or below the walls are ignored, using the material and thickness for the floor separation.
 
-All doses will be corrected by the inverse square law by finding the distance to the source for each pixel.<br>
+All doses will be corrected by the inverse square law by finding the distance to the source for each pixel. Distances shorter than 0.1m will be set to 0.1m to avoid dividing by zero and doses closer to the source is not relevant for shielding purposes.<br>
 If at the same floor, the dose is corrected by the occupancy factors. For the floor above or below an occupancy factor of 1 will always be used. The occupancy factors will not affect the maximum doserates.<br>
 
 And finally the dose per workday will be multiplied by the given number of workdays specified.
