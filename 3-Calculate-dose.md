@@ -21,7 +21,7 @@ If at the same floor, the dose is corrected by the occupancy factors. For the fl
 
 And finally the dose per workday will be multiplied by the given number of workdays specified.
 
-Take a look at the numeric examples in chapter 5 Validation.
+Take a look at the numeric examples in [chapter 5 Validation](5-Validation).
 
 ## Calculating CT dose
 A model based on [Wallace et al 2012](https://pubmed.ncbi.nlm.nih.gov/22327169/) is used to calculate the non-isotropic doserate of the CT. Wallace et al proposed some generic parameters specifying scatter factors per DLP at 1m in front, side and rear of gantry and giving the angles for which the gantry shield the dose. The proposed generic models for body and head CT scans are defined as the scatter models 'Body' and 'Head'.
