@@ -11,7 +11,7 @@ WIKIDOC PDFONLY -->
 ## Exe file
 
 It is recommended to run the Python version to better report errors, but if that is not an option or too unfamiliar to you, please feel free to use the exe version. The exe version will not be updated as frequently as the Python version so that would be another drawback to consider.<br>
-...link...
+Download the zip file for [v2.0.1](https://dl.orangedox.com/fQmVxdS3GEwNegyrKo), extract the files and find Shield_NM_CT.exe in the Shield_NM_CT folder.
 
 ## Install the python package
 From [Code](https://github.com/EllenWasbo/Shield_NM_CT) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
