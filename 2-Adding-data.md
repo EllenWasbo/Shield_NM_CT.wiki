@@ -43,6 +43,9 @@ To combine scatter properties for different type of procedures (e.g. body or hea
 ## Adding other kV sources
 For kV sources with isotropic scatter factors defined (could be e.g. CBCTs) specify uGy/procedure at 1m. Mouse-click and press return or the button 'Get source coordinates...' to add the source coordinates to the selected row of the source table.
 
+## Adding Calculation points
+Dose and maximum doserate can be viewed by pointing the mouse over the map, but some might want to list the dose and maximum doserate at given positions. By defining points in the Calculation points tab this is possible.
+
 ## Saving and loading data as project
 After adding data, these can be saved as a project as files in a project folder. The folder will contain the tables of areas, walls and sources as .csv files together with the floorplan image and general values (number of workdays to sum, floor heights and materials between floors) saved as a .yaml file.
 
