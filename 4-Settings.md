@@ -24,7 +24,7 @@ For Lu-177 the gamma ray constants are found from [Bellamy et al (2022)](https:/
 
 <img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/131037bd-1e13-44db-a5dd-952862bb0aa6">
 
-### CT doserate maps
+### CT scatter models
 The CT scatter models are based on [Wallace et al (2012)](https://pubmed.ncbi.nlm.nih.gov/22327169/) and the suggested models Body and Head are included.
 
 In addition there is an option to soften the border between the rear/front and the side of the gantry for a specified 
