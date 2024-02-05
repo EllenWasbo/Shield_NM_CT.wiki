@@ -15,8 +15,23 @@ If Shield_NM_CR cannot find user preferences in AppData or Temp you will be aske
 While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully...).
 
 ### Isotopes
+All isotopes to be used for calculations need to be defined in Settings-Isotopes.
+Here halflife and dose rate constants 1m from point source and 1m from patient as source.
+Default values in Shield_NM_CT:
+For F-18 the dose rate constants come from [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107). For Tc-99m, I-123 and I-131 the dose rate constants come from [RPII 09/01](https://inis.iaea.org/collection/NCLCollectionStore/_Public/41/081/41081618.pdf?r=1).
+For Lu-177 the gamma ray constants are found from [Bellamy et al (2022)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9667277/) hwo measured external doses 1m away from 230 Lu-177 patients. The doserate from the patients is in Shield_NM_CT set as default to the average doserate that they found (0.0037 uSv/h per MBq). The range was 0.0024-0.0058 uSv/h per MBq so if you would like a more conservative calculation you may increase this number.
 
 ### CT doserate maps
+The CT scatter models are based on [Wallace et al (2012)](https://pubmed.ncbi.nlm.nih.gov/22327169/) and the suggested models Body and Head are included.
+
+In addition there is an option to soften the border between the rear/front and the side of the gantry for a specified 
+range (in degrees).
+
+Also, as the measured values tend to show a flatter ray-front than spherical, there is an option to flatten a specified
+range at front or rear with a specified power. In the sector, where the scatter factors are flattened, the doserates are
+multiplied by <br>
+(1 - abs(sin(a - A)))^P<br>
+where a=the angle of the pixel, A=the specified angle where flattening should start/stop, P = the flattening power.
 
 ### Materials
 
