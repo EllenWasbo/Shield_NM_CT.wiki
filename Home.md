@@ -139,7 +139,7 @@ WIKIDOC PDFONLY -->
 
 Shield NM CT - calculate dose distributions by adding radioactive sources and CT sources shielded by walls and adjusted by occupancy factors.
 
-The Wiki can also be downloaded as [pdf-manual](https://dl.orangedox.com/Klm9h32Yyh073aOjMO).
+The Wiki can also be downloaded as [pdf-manual](https://www.dropbox.com/scl/fi/3la5ls0y3b0xrh8vyt95c/Shield_NM_CT_user_manual.pdf?rlkey=dy5s169pa4jzx12gr2bn5rdzz&dl=0).
 
 Shield_NM_CT was previously only available coded in IDL ([link to the IDL version](https://github.com/EllenWasbo/Shield_NM_CT_old_IDL/wiki)), but version 2 and further will use Python. Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list. Projects saved as .dat files using the IDL version can be imported to the Python version.
 
