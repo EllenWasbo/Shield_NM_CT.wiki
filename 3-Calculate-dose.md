@@ -28,7 +28,9 @@ A model based on [Wallace et al 2012](https://pubmed.ncbi.nlm.nih.gov/22327169/)
 
 To smooth the border between front/rear scatter factors and the factors shielded by the gantry you may also specify a sector for which the front/rear scatter factors are linearly lowered towards the side of the gantry.
 
-As can be seen in the paper by Wallace et al, the spherical model at front and rear may overestimate the scatter factors. To account for this there is given an option to "flatten" the values in a specified sector. This is used to estimate a fit for the scatter factors given
+As can be seen in the paper by Wallace et al, the spherical model at front and rear may overestimate the scatter factors. To account for this there is given an option to "flatten" the values in a specified sector. This is used to estimate a fit for the scatter factors given.
+
+Read more about how to [create new or edit the CT scatter models](4-Settings#ct-scatter-models).
 
 ## Calculating dose from other kV sources
 The calculations of kV sources with isotropic dose distribution will be similar to calculating CT dose except for a simple spherical model of the scattered radiation.
