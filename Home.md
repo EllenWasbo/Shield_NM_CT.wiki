@@ -141,7 +141,7 @@ Shield NM CT - calculate dose distributions by adding radioactive sources and CT
 
 The Wiki can also be downloaded as [pdf-manual](https://www.dropbox.com/scl/fi/3la5ls0y3b0xrh8vyt95c/Shield_NM_CT_user_manual.pdf?rlkey=dy5s169pa4jzx12gr2bn5rdzz&dl=0).
 
-Shield_NM_CT was previously only available coded in IDL ([link to the IDL version](https://github.com/EllenWasbo/Shield_NM_CT_old_IDL/wiki)), but version 2 and further will use Python. Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list. Projects saved as .dat files using the IDL version can be imported to the Python version.
+Shield_NM_CT was previously only available coded in IDL ([link to the IDL version](https://github.com/EllenWasbo/Shield_NM_CT_old_IDL/wiki)), but version 2 and further will use Python. Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 The software is licensed under the terms of [GPL v2](http://choosealicense.com/licenses/gpl-2.0/) which include the text 'BECAUSE THE PROGRAM IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE PROGRAM .... THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU'. So no warranty, but with a promise that I have done my best and will continue to optimize it in the foreseeable future.
 
