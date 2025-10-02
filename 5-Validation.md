@@ -3,7 +3,7 @@
 WIKIDOC PDFONLY -->
 
 ## Calculation examples NM
-From the test folder you may find the 'Simple project' with one isotope placed on a simple map with a lead and a concrete wall. Calculation points are added to test different simplified conditions.
+From the tests folder you may find the 'Simple project' with one isotope placed on a simple map with a lead and a concrete wall. Calculation points are added to test different simplified conditions.
 This is used for validation when releasing new versions to assure that the calculations are still correct. You may also use this to validate your own added or edited configuration settings.
 
 Calculations are based on the formalism described in [AAPM TG108](https://aapm.onlinelibrary.wiley.com/doi/epdf/10.1118/1.2135911).
@@ -67,3 +67,9 @@ Transmission through 200 mm concrete `= 0.0258`<br>
 Calculation point 'top' should be the same as calculation `point 'left' * 0.0126 = 1.30 mSv * 0.0126 = 0.016 mSv`<br>
 Calculation point 'bottom' should be the same as calculation `point 'left' * 0.0904 = 8.15 mSv * 0.0904 = 0.033 mSv`<br>
 These calculations fits with the calculations shown above.
+
+## Validating Siemens CT isodose map
+The CT scatter model "Siemens140" included has been fitted to the isodose map for CT Edge from Siemens. The resulting differences between this model in Shield_NM_CT and the tabulated isodose map from Siemens is visualized below for coronal and sagittal view.
+
+
+
