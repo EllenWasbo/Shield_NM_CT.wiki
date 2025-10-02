@@ -71,5 +71,5 @@ These calculations fits with the calculations shown above.
 ## Validating Siemens CT isodose map
 The CT scatter model "Siemens140" included has been fitted to the isodose map for CT Edge from Siemens. The resulting differences between this model in Shield_NM_CT and the tabulated isodose map from Siemens is visualized below for coronal and sagittal view.
 
-
-
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_siemens_cor.png" width="500" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_siemens_sag.png" width="500" />
