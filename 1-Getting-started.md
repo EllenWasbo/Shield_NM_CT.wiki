@@ -54,9 +54,8 @@ Clone the repository from GitHub or download the zip. Then using Anaconda start 
 
 ```bash
 cd <to the folder above folder src>
-pip install --user --proxy=http://<proxyserver_name>:<port#> -r requirements.txt
+pip install --user -r requirements.txt
 ```
-On my hospital computer I need the --proxy=http://<proxyserver_name>:<port#> as an argument to the pip install arguments. If your not behind a proxy server skip that argument.
 
 Now to run the code you will need to run a script to redefine import statements (they need to be different than in the solution installing imageQC as a package).
 
