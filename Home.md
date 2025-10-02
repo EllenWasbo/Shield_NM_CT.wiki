@@ -61,7 +61,7 @@ WIKIDOC HTMLFOOT -->
 
 <!-- WIKIDOC COVER
 <div class='covertitle'><b>Shield NM CT</b> User Manual<br><span class='generated'>generated from Shield NM CT github wiki: ###_WIKIDOC_GENDATE_###</span></div>
-<div><img src="https://github.com/EllenWasbo/Shield_NM_CT/blob/main/src/Shield_NM_CT/icons/logo_splash.png?raw=true" align=right width="256"></div>
+<div><img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/icons/logo_splash.png?raw=true" align=right width="256"></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
