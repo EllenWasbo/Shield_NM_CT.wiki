@@ -3,7 +3,7 @@
 WIKIDOC PDFONLY -->
 
 ## Loading a floor map
-<img src="https://github.com/EllenWasbo/Shield_NM_CT/blob/main/src/Shield_NM_CT/icons/floorPlan.png?raw=true" height="30px" /><br>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/icons/floorPlan.png?raw=true" height="30px" /><br>
 By default a mesh-grid is loaded to the software. This can be used, but you may also load your floor plan  to easily draw your sources, walls and defined ares on top of this.
 The floor plan should be either a jpg or png image. Often you have a pdf for you floorplan, then take a print screen of the area of interest. If you know that you will need to change this image
 later (as the room design plan changes), you should try to make notes on how you zoomed your pdf to have a matching image size (in number of pixels) next time. Rescaling and adjusting is currently not an option
@@ -23,7 +23,7 @@ To edit the area you may pick the area from the floor map and drag the squared h
 For the floor above and below the occupancy factor cannot be changed from 1.
 
 ## Adding walls
-Add walls with specific shielding materials and thickess to the floor plan by mouse-click and drag lines while in the Walls tab. Press return or the button 'Get wall coordinates...' to add the wall coordinates to the selected row of the walls table. By default Lead and Concrete are available materials. You may add more materials and shielding properties in the Settings manager <img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/icons/gears.png" height="30px" />.
+Add walls with specific shielding materials and thickess to the floor plan by mouse-click and drag lines while in the Walls tab. Press return or the button 'Get wall coordinates...' to add the wall coordinates to the selected row of the walls table. By default Lead and Concrete are available materials. You may add more materials and shielding properties in the Settings manager <img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/icons/gears.png?raw=true" height="30px" />.
 
 If the Rectify option is checked the wall will be forced to be horizontal or vertical.
 To edit the wall you may pick the wall from the floor map and drag the squared handles to adjust the wall.
