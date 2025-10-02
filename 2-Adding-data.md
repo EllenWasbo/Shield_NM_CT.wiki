@@ -23,7 +23,7 @@ To edit the area you may pick the area from the floor map and drag the squared h
 For the floor above and below the occupancy factor cannot be changed from 1.
 
 ## Adding walls
-Add walls with specific shielding materials and thickess to the floor plan by mouse-click and drag lines while in the Walls tab. Press return or the button 'Get wall coordinates...' to add the wall coordinates to the selected row of the walls table. By default Lead and Concrete are available materials. You may add more materials and shielding properties in the Settings manager <img src="https://github.com/EllenWasbo/Shield_NM_CT/blob/main/src/Shield_NM_CT/icons/gears.png?raw=true" height="30px" />.
+Add walls with specific shielding materials and thickess to the floor plan by mouse-click and drag lines while in the Walls tab. Press return or the button 'Get wall coordinates...' to add the wall coordinates to the selected row of the walls table. By default Lead and Concrete are available materials. You may add more materials and shielding properties in the Settings manager <img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/icons/gears.png" height="30px" />.
 
 If the Rectify option is checked the wall will be forced to be horizontal or vertical.
 To edit the wall you may pick the wall from the floor map and drag the squared handles to adjust the wall.
