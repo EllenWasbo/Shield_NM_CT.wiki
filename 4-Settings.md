@@ -46,7 +46,7 @@ The model is fit to data for isodose map for a Siemens Edge scanner. This model 
 
 The image below link the different parameters to the figure by arrows and color coded angle segments.
 
-
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/ct_model_explained.png" width="1200" />
 
 ### Materials
 Before defining shielding properties for different materials the material have to be defined by name.<br> 
