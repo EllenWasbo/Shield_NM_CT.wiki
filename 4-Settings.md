@@ -42,7 +42,11 @@ where
 
 <img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/bfdd2d78-da11-4132-b5f4-1432797fbf9a">
 
-The model is fit to data for isodose map for a Siemens Edge scanner. This model is available as Siemens140 (as the isodose map is given by uGy/mAs at 140 kVp).  
+The model is fit to data for isodose map for a Siemens Edge scanner. This model is available as Siemens140 (as the isodose map is given by uGy/mAs at 140 kVp).
+
+The image below link the different parameters to the figure by arrows and color coded angle segments.
+
+
 
 ### Materials
 Before defining shielding properties for different materials the material have to be defined by name.<br> 
