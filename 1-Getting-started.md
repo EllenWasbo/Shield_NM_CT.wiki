@@ -19,31 +19,26 @@ From [Code](https://github.com/EllenWasbo/Shield_NM_CT) press the Code button an
 ## Run the python code in dedicated virtual environment
 This is how I prefer running the code. If you are not allowed to create a virtual environment or have other issues with this option due to restrictions on your hospital computer - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
 
-If using PyCharm start a new project / virtual environment. If running the conde cmd.exe in Anaconda, create and activate a new virtual environment:
+Shield_NM_CT require python version 3.11-3.13.
 
+If using PyCharm start a new project / virtual environment. If running the conde cmd.exe in Anaconda, create and activate a new virtual environment:
 ```bash
 conda create --name vShield
 conda activate vShield
 ```
+Verify the python version (3.11-3.13) using `python --version`
 
 Now when you have an active virtual environment:
 ```bash
 cd <to the folder above folder src>
-```
-
-Note before the next step: If you are planning to use Spyder (editor/developing tool for Python) you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src to avoid messing with Spyder. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
-
-```bash
 pip install -e .
 ```
-(If warnings about pytq5: `pip uninstall pyqt5` and possibly `pip uninstall matplotlib`)
 On my hospital computer I need to [edit the .condarc file](https://conda.io/projects/conda/en/latest/user-guide/configuration/use-condarc.html) to set the proxy_servers settings before running pip install -e .
 
 To run the application:
 ```bash
 python -m Shield_NM_CT.Shield_NM_CT
 ```
-If you did remove PyQt5 from setup.cfg above and you get errors about the program not finding modules PyQt... Rerun the install with the PyQt5 and matplotlib back in place for setup.cfg (copy from the original file).
 
 If running the code from cmd.exe in Anaconda you will need to activate the virtual environment if the cmd.exe window has been closed:
  ```bash
@@ -78,16 +73,7 @@ cd ..
 cd src\Shield_NM_CT
 python -m Shield_NM_CT
 ```
-
 Next time cd to src\Shield_NM_CT and run Shield_NM_CT is the only thing you will need to start the program. 
-On my hospital computer I needed to uninstall PyQt5 after installing all from requirements.txt as Spyder needed an older version. 
-If that is also the case for you:
-
-```bash
-pip uninstall PyQt5
-```
-Verify that you remove it from your user folder and accept with Y for yes. Then you can try running Shield_NM_CT again.
-
 
 ## Run python code with Spyder
 
