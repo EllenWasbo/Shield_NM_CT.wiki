@@ -22,6 +22,8 @@ Default values in Shield_NM_CT:<br>
 For F-18 the dose rate constants come from [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107). For Tc-99m, I-123 and I-131 the dose rate constants come from [RPII 09/01](https://inis.iaea.org/collection/NCLCollectionStore/_Public/41/081/41081618.pdf?r=1).
 For Lu-177 the gamma ray constants are found from [Bellamy et al (2022)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9667277/) who measured external doses 1m away from 230 Lu-177 patients. The doserate from the patients is in Shield_NM_CT set as default to the average doserate that they found (0.0037 uSv/h per MBq). The range was 0.0024-0.0058 uSv/h per MBq so if you would like a more conservative calculation you may increase this number.
 
+Dose rate constants are also given in [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f). These values (if the column Effective is chosen) are generally lower (2-35%) than the default factors in Shield_NM_CT and do not include dose rates from patient. The booklet can be used when adding isotopes to Shield_NM_CT.
+
 <img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/131037bd-1e13-44db-a5dd-952862bb0aa6">
 
 ### CT scatter models
@@ -59,8 +61,8 @@ Showing the true thickness makes little sence when using very thin materials (ty
 <img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/24445cf9-f9e7-4f26-8558-f0469cea0a8d">
 
 ### Shield data
-For each combination of shielding material and source type information on how to calculate the transmission should be given either by the Archer equation or by half and tenth value layers. The Archer equation will be used if the alpha, beta and gamma values are set. Else first and second half and tenth value layers will be used according to the method described in the Canadian [Radionuclide Information Booklet (2023)](https://nuclearsafety.gc.ca/pubs_catalogue/uploads/radionuclide-information-booklet-2022-eng.pdf).
-By default alpha, beta, gamma are defined for F-18 according to [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107) and for CT spectrums of 120 and 140 kVp according to NCRP 149.
+For each combination of shielding material and source type information on how to calculate the transmission should be given either by the Archer equation or by half and tenth value layers. The Archer equation will be used if the alpha, beta and gamma values are set. Else first and second half and tenth value layers will be used according to the method described in the Canadian [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f).
+By default alpha, beta, gamma are defined for F-18 according to [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107). The remaining isotopes have defined HVL/TVL from the Canadian Booklet (currently work in progress to change default values from booklet 2022 to 2025 and option to import values from booklet 2025). When adding other isotopes or adding steel as material this booklet may be used. CT spectrums of 120 and 140 kVp according to NCRP 149.
 
 <img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/469c3782-bffd-4b5e-aa61-cc395d1df8d9">
 
