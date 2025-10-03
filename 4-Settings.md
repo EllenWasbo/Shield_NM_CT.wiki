@@ -22,7 +22,7 @@ Default values in Shield_NM_CT:<br>
 For F-18 the dose rate constants come from [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107). For Tc-99m, I-123 and I-131 the dose rate constants come from [RPII 09/01](https://inis.iaea.org/collection/NCLCollectionStore/_Public/41/081/41081618.pdf?r=1).
 For Lu-177 the gamma ray constants are found from [Bellamy et al (2022)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9667277/) who measured external doses 1m away from 230 Lu-177 patients. The doserate from the patients is in Shield_NM_CT set as default to the average doserate that they found (0.0037 uSv/h per MBq). The range was 0.0024-0.0058 uSv/h per MBq so if you would like a more conservative calculation you may increase this number.
 
-Dose rate constants are also given in [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f). These values (if the column Effective is chosen) are generally lower (2-35%) than the default factors in Shield_NM_CT and do not include dose rates from patient. The booklet can be used when adding isotopes to Shield_NM_CT.
+Dose rate constants are also given in [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f). These values (if the column Effective is chosen) are generally lower (2-35%) than the default factors in Shield_NM_CT and do not include dose rates from patient. The user is free to change and save these values.
 
 <img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/131037bd-1e13-44db-a5dd-952862bb0aa6">
 
