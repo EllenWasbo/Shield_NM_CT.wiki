@@ -24,7 +24,9 @@ For Lu-177 the gamma ray constants are found from [Bellamy et al (2022)](https:/
 
 Dose rate constants are also given in [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f). These values (if the column Effective is chosen) are generally lower (2-35%) than the default factors in Shield_NM_CT and do not include dose rates from patient. The user is free to change and save these values.
 
-<img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/131037bd-1e13-44db-a5dd-952862bb0aa6">
+When adding new isotopes one may choose isotopes from the list of isotopes defined in the Booklet and also add the shielding properties given in the Booklet.
+
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/settings_isotopes.png" width="1200" />
 
 ### CT scatter models
 The CT scatter models are based on [Wallace et al (2012)](https://pubmed.ncbi.nlm.nih.gov/22327169/) and the suggested models Body and Head are included.
