@@ -69,7 +69,7 @@ Calculation point 'bottom' should be the same as calculation `point 'left' * 0.0
 These calculations fits with the calculations shown above.
 
 ## Validating Siemens CT isodose map
-The CT scatter model "Siemens140" included has been fitted to the isodose map for CT Edge from Siemens. The resulting differences between this model in Shield_NM_CT and the tabulated isodose map from Siemens is visualized below for coronal and sagittal view.
+The CT scatter model "Siemens140" included has been fitted to the isodose map for CT Edge from Siemens. The resulting differences between this model in Shield_NM_CT and the tabulated isodose map from Siemens is visualized below for coronal and sagittal view. The focus while fitting has been the outer values and close to the border of the segment shielded by the gantry. The shielding effect of the table can not be simulated by this model and thus these values will be overestimated. 
 
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_siemens_cor.png" width="400" />
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_siemens_sag.png" width="500" />
