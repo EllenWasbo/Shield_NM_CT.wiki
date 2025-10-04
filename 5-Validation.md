@@ -72,8 +72,8 @@ These calculations fits with the calculations shown above.
 The CT scatter model "Siemens140" included has been fitted to the isodose map for CT Edge from Siemens. 
 From the tests folder you may find the project folder 'SiemensCT_verify'. The images below shows the resulting dosemap from 100 days of 100 mAs pr patient and 10 patients pr day. The next images visualize the resulting differences between this model in Shield_NM_CT and the tabulated isodose map from Siemens. The sagital map is found by repeated calculations at different floor heights. The focus while fitting has been the outer values of the Siemens dose map. Values close to the border of the segment shielded by the gantry are not very precise with little practical consequence to shielding strategies. The shielding effect of the patient support table can not be simulated by this model and the values under the table will be overestimated.
 
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_dosemap.png" width="40%" />
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_points.png" width="40%" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_dosemap.png" width="45%" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_points.png" width="45%" />
 
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_siemens_cor.png" width="40%" />
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_ct_model_siemens_sag.png" width="50%" />
