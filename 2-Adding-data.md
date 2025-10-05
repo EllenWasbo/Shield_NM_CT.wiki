@@ -10,13 +10,14 @@ later (as the room design plan changes), you should try to make notes on how you
 of Shield_NM_CT.
 
 ## Scaling the floor plan
-To tell the software the scale of the image you will need to draw a line on the floor plan and tell the actual length of that line in meters. Use the Scale tab. Mouse-click and drag to draw the line and press Return or the button 'Get scale coordinates...' to register the line as the scale line. Set the length. If the scale and length is not set, dose calculations can not be performed.<br>
+To tell the software the scale of the image you will need to draw a line on the floor plan and tell the actual length of that line in meters. Use the Scale tab. Mouse-click and drag to draw the line and press Return or the button 'Get scale coordinates...' to register the line as the scale line. Set the length. If the scale and length is not set, dose calculations can not be performed.<br><br>
+To edit the scaling line graphically on the floor plan, make sure the Scale tab is selected and that zoom / pan is not active. Then when mouse-clicking the scale line, white squares appear. Drag these squares to adjust the line.
 
 <img width="436" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/282db0f0-93f3-492f-a941-24ff5682eb2d">
 
 ## Adding areas
-By default the occupancy factor is 1 for the floor plan. You may define (named) areas to reduce the occupancy factors in specific areas. Activate the Areas tab and define rectangles by mouse-click and drag. Press return or the button 'Get area as marked...' to add the marked coordinates to the selected row in the table. Press + or the button '+' to add a new area to the table. Adjust the occupancy factors according to the type of room/area.
-To edit the area you may pick the area from the floor map and drag the squared handles to adjust the area.
+By default the occupancy factor is 1 for the floor plan. You may define (named) areas to reduce the occupancy factors in specific areas. Activate the Areas tab and define rectangles by mouse-click and drag. Press return or the button 'Get area as marked...' to add the marked coordinates to the selected row in the table. Press + or the button '+' to add a new area to the table. Adjust the occupancy factors according to the type of room/area.<br><br>
+To edit an area graphically on the floor plan, make sure the Areas tab is selected and that zoom / pan is not active. Then when mouse-clicking the area will select it and white squares appear. Drag these squares to adjust the area size.
 
 <img width="806" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/d6c63719-edd2-4b5b-8f69-49c02ca165fa">
 
@@ -27,6 +28,8 @@ Add walls with specific shielding materials and thickess to the floor plan by mo
 
 If the Rectify option is checked the wall will be forced to be horizontal or vertical.
 To edit the wall you may pick the wall from the floor map and drag the squared handles to adjust the wall.
+
+To edit the walls graphically on the floor plan, make sure the Walls tab is selected and that zoom / pan is not active. Then when mouse-clicking the wall, white squares will appear at line ends. Drag these squares to adjust the wall.
 
 <img width="879" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/783b7c4e-2b68-423b-a43b-782c17b71071">
 
