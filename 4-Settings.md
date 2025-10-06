@@ -66,7 +66,7 @@ Showing the true thickness makes little sence when using very thin materials (ty
 For each combination of shielding material and source type information on how to calculate the transmission should be given either by the Archer equation or by half and tenth value layers. The Archer equation will be used if the alpha, beta and gamma values are set. Else first and second half and tenth value layers will be used according to the method described in the Canadian [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f).
 By default alpha, beta, gamma are defined for F-18 according to [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107). The remaining isotopes have defined HVL/TVL from the Canadian Booklet (currently work in progress to change default values from booklet 2022 to 2025 and option to import values from booklet 2025). When adding other isotopes or adding steel as material this booklet may be used. CT spectrums of 120 and 140 kVp according to NCRP 149.
 
-<img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/469c3782-bffd-4b5e-aa61-cc395d1df8d9">
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/settings_shield_data.png" width="1200" />
 
 ### Color settings
 To visual illustration of areas within or outside tolerance values for total dose and doserate the colormaps can be set.
@@ -74,6 +74,6 @@ By default the settings are set according to Norwegian legislation where the dos
 for radiation workers and within 0.25 mSv/year for the general public. 0.5 mSv/year is included to better show the grading in between these limits.
 Default number of days to calculate is also 230, which correspond to number of working days per year as the dose limits are given per year. 
 
-<img width="944" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/f90d1b7b-0b2a-4605-a770-c821cb265efc">
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/settings_colormaps.png" width="1200" />
 
 Norwegian legislation also demand doserates lower than 7.5 uSv/h outside the room where a source is positioned. Some vendors recommend maximum 1 uSv/h above natural background for equipments like PET and gamma camera. This is why the default colorchanges for maximum doserate calulations are set to these two values.
