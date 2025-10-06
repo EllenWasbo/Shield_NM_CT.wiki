@@ -64,8 +64,8 @@ Transmission through t = 2mm lead `= 0.1 * 10 ^-[t-TVL1]/TVL2) = 0.01`<br>
 Concrete: 1st HVL = 66.6, 2nd HVL = 31.7, 1st TVL = 135.3, 2nd TVL = 83.7<br>
 Transmission through 200 mm concrete `= 0.0169`<br>
 
-Calculation point 'top' behind 2mm lead should be the same as calculation `point 'left' * 0.0126 = 1.30 mSv * 0.01 = 0.013 mSv`<br>
-Calculation point 'bottom' behind concrete should be the same as calculation `point 'left' * 0.0169 = 1.30 mSv * 0.0169 = 0.022 mSv`<br>
+Point 'top' behind 2mm lead should be the same as calculation `point 'left' * 0.0126 = 1.30 mSv * 0.01 = 0.013 mSv`<br>
+Point 'bottom' behind concrete should be the same as calculation `point 'left' * 0.0169 = 1.30 mSv * 0.0169 = 0.022 mSv`<br>
 These calculations fits with the calculations shown above.
 
 ## Validating Siemens CT isodose map
