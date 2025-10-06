@@ -22,7 +22,7 @@ By default the occupancy factor is 1 for the floor plan. You may define (named) 
 
 To edit an area graphically on the floor plan, make sure the Areas tab is selected and that zoom / pan is inactive. Mouse-click in the area to select it and white squares appear as on the image below. Drag these squares to adjust the area size.
 
-<img width="800" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/edit_area.png">
+<img width="400" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/edit_area.png">
 
 For the floor above and below the occupancy factor cannot be changed from 1.
 
