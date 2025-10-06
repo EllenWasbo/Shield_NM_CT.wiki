@@ -43,8 +43,8 @@ Calculation of distances stops at 0.1 m (to avoid dividing by zero). The calcula
 
 Now we change the isotope to Tc-99m of 100 MBq at t0, arriving this point 3 hours after (t1).
 
-<img width="400" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/8d338dd1-0dc9-4510-a467-081fc3d9a51f">
-<img width="400" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_Tc_99m_table.png">
+<img width="45%" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/8d338dd1-0dc9-4510-a467-081fc3d9a51f">
+<img width="45%" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_Tc_99m_table.png">
 
 Maximum doserate (uSv/h) 1m from this location without shielding (calculation point 'left'):<br>
 `= gamma ray constant (uSv/h per MBq @ 1m) in patient * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`<br>
