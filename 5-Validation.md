@@ -44,7 +44,7 @@ Calculation of distances stops at 0.1 m (to avoid dividing by zero). The calcula
 Now we change the isotope to Tc-99m of 100 MBq at t0, arriving this point 3 hours after (t1).
 
 <img width="416" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/8d338dd1-0dc9-4510-a467-081fc3d9a51f">
-<img width="363" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/2643d783-36e7-46e9-a16f-1251ea4a8eb0">
+<img width="363" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/valid_Tc_99m_table.png">
 
 Maximum doserate (uSv/h) 1m from this location without shielding (calculation point 'left'):<br>
 `= gamma ray constant (uSv/h per MBq @ 1m) in patient * activity at t0 (MBq) * decay in t1 * transmission / distance (m) ^2`<br>
@@ -59,13 +59,13 @@ and dose in mSv over the 1000 workdays (calculation point 'left'):<br>
 Behind the lead and concrete wall the transmission factor is less than 1, calculated using the model proposed in [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f) using the first and second half and tenth value layers (HVL1, HVL2, TVL1, TVL2). In short; HVL1 is used for shielding with thickness less than HVL1, HVL2 is used after HVL1 if thickness is less than TVL1, TVL2 is used after TVL1 if thickness is larger than TVL1.
 
 From the booklet:<br>
-Lead: 1st HVL = 0.4, 2nd HVL = 0.3, 1st TVL = 1.1, 2nd TVL = 1.0<br>
-Transmission through t = 2mm lead `= 0.1 * 10 ^-[t-TVL1]/TVL2) = 0.0126`<br>
-Concrete: 1st HVL = 84.3, 2nd HVL = 30.5, 1st TVL = 151.0, 2nd TVL = 83.2<br>
-Transmission through 200 mm concrete `= 0.0258`<br>
+Lead: 1st HVL = 0.36, 2nd HVL = 0.31, 1st TVL = 1.06, 2nd TVL = 0.94<br>
+Transmission through t = 2mm lead `= 0.1 * 10 ^-[t-TVL1]/TVL2) = 0.01`<br>
+Concrete: 1st HVL = 66.6, 2nd HVL = 31.7, 1st TVL = 135.3, 2nd TVL = 83.7<br>
+Transmission through 200 mm concrete `= 0.0169`<br>
 
-Calculation point 'top' should be the same as calculation `point 'left' * 0.0126 = 1.30 mSv * 0.0126 = 0.016 mSv`<br>
-Calculation point 'bottom' should be the same as calculation `point 'left' * 0.0904 = 8.15 mSv * 0.0904 = 0.033 mSv`<br>
+Calculation point 'top' behind 2mm lead should be the same as calculation `point 'left' * 0.0126 = 1.30 mSv * 0.01 = 0.013 mSv`<br>
+Calculation point 'bottom' behind concrete should be the same as calculation `point 'left' * 0.0169 = 1.30 mSv * 0.0169 = 0.022 mSv`<br>
 These calculations fits with the calculations shown above.
 
 ## Validating Siemens CT isodose map
