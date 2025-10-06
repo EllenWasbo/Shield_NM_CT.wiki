@@ -16,10 +16,13 @@ To edit the scaling line graphically on the floor plan, make sure the Scale tab 
 <img width="436" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/282db0f0-93f3-492f-a941-24ff5682eb2d">
 
 ## Adding areas
-By default the occupancy factor is 1 for the floor plan. You may define (named) areas to reduce the occupancy factors in specific areas. Activate the Areas tab and define rectangles by mouse-click and drag. Press return or the button 'Get area as marked...' to add the marked coordinates to the selected row in the table. Press + or the button '+' to add a new area to the table. Adjust the occupancy factors according to the type of room/area.<br><br>
-To edit an area graphically on the floor plan, make sure the Areas tab is selected and that zoom / pan is not active. Then when mouse-clicking the area will select it and white squares appear. Drag these squares to adjust the area size.
+By default the occupancy factor is 1 for the floor plan. You may define (named) areas to reduce the occupancy factors in specific areas. Activate the Areas tab and define rectangles by mouse-click and drag. Press return or the button 'Get area as marked...' to add the marked coordinates to the selected row in the table. Press + or the button '+' to add a new area to the table. Adjust the occupancy factors according to the type of room/area.
 
 <img width="806" alt="image" src="https://github.com/EllenWasbo/Shield_NM_CT/assets/16964680/d6c63719-edd2-4b5b-8f69-49c02ca165fa">
+
+To edit an area graphically on the floor plan, make sure the Areas tab is selected and that zoom / pan is inactive. Mouse-click in the area to select it and white squares appear as on the image below. Drag these squares to adjust the area size.
+
+
 
 For the floor above and below the occupancy factor cannot be changed from 1.
 
