@@ -56,7 +56,7 @@ and dose in mSv over the 1000 workdays (calculation point 'left'):<br>
 `= 0.001 * 1 * 1000 * 1 * 0.0195 * [100 * exp(-ln(2)*t1/6.01))] * [~~duration~~ * 6.01/(ln(2)*~~duration~~) * [1 - exp(-ln(2)*duration/6.01] ] * 1 / 1^2`<br>
 `= 1.30 mSv`
 
-Behind the lead and concrete wall the transmission factor is less than 1, calculated using the model proposed in [CNSC Radionuclide Information Booklet (2023)](https://nuclearsafety.gc.ca/pubs_catalogue/uploads/radionuclide-information-booklet-2022-eng.pdf) using the first and second half and tenth value layers (HVL1, HVL2, TVL1, TVL2). In short; HVL1 is used for shielding with thickness less than HVL1, HVL2 is used after HVL1 if thickness is less than TVL1, TVL2 is used after TVL1 if thickness is larger than TVL1.
+Behind the lead and concrete wall the transmission factor is less than 1, calculated using the model proposed in [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f) using the first and second half and tenth value layers (HVL1, HVL2, TVL1, TVL2). In short; HVL1 is used for shielding with thickness less than HVL1, HVL2 is used after HVL1 if thickness is less than TVL1, TVL2 is used after TVL1 if thickness is larger than TVL1.
 
 From the booklet:<br>
 Lead: 1st HVL = 0.4, 2nd HVL = 0.3, 1st TVL = 1.1, 2nd TVL = 1.0<br>
