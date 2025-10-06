@@ -28,7 +28,7 @@ WIKIDOC CONFIG -->
 
 	h1 { page-break-before: always; font-size: 26.6px; }
 	h2 { margin-top: 3ex; font-size: 20px; }
-	h3 { margin-top: 3ex; font-size: 13.3px}
+	h3 { margin-top: 3ex; font-size: 20px; font-weight: normal; font-style: italic; text-decoration: underline; }
 
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
@@ -61,7 +61,7 @@ WIKIDOC HTMLFOOT -->
 
 <!-- WIKIDOC COVER
 <div class='covertitle'><b>Shield NM CT</b> User Manual<br><span class='generated'>generated from Shield NM CT github wiki: ###_WIKIDOC_GENDATE_###</span></div>
-<div><img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/icons/logo_splash.png?raw=true" align=right width="256"></div>
+<div><img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/icons/logo_splash.png" align=right width="256"></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
