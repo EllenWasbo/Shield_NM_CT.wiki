@@ -26,7 +26,9 @@ If using PyCharm start a new project / virtual environment. If running the conda
 conda create --name vShield
 conda activate vShield
 ```
-Verify the python version (3.11-3.13) (`python --version`).<br>
+Verify the python version (3.11-3.13) (`python --version`).
+
+
 NB - if you are upgrading to v2.1 from v2.0 you should make sure to delete the previous virtual environment (`conda remove --name vShield --all`) to avoid conflict between PyQt5 and PyQt6 or uninstall PyQt5 (`pip uninstall PyQt5`) when/if you get the error.
 
 
