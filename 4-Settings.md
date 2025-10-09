@@ -64,7 +64,7 @@ Showing the true thickness makes little sence when using very thin materials (ty
 
 ### Shield data
 For each combination of shielding material and source type information on how to calculate the transmission should be given either by the Archer equation or by half and tenth value layers. The Archer equation will be used if the alpha, beta and gamma values are set. Else first and second half and tenth value layers will be used according to the method described in the Canadian [Radionuclide Information Booklet (2025)](https://open.canada.ca/data/en/info/ac988c2a-ce33-4e8e-bf64-2c052c50892f).
-By default alpha, beta, gamma are defined for F-18 according to [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107). The remaining isotopes have defined HVL/TVL from the Canadian Booklet (currently work in progress to change default values from booklet 2022 to 2025 and option to import values from booklet 2025). When adding other isotopes or adding steel as material this booklet may be used. CT spectrums of 120 and 140 kVp according to NCRP 149.
+By default alpha, beta, gamma are defined for F-18 according to [AAPM TG108](https://www.aapm.org/pubs/reports/detail.asp?docid=107). The remaining isotopes have defined HVL/TVL from the Canadian Booklet (as of default unless you have a config file from versions prior to 2.1.1). When adding other isotopes or adding steel as material this booklet may be used. There is an option to import values from the 2025 Booklet when adding isotopes in Settings - isotopes or when editing Shield data for a specific material. CT spectrums of 120 and 140 kVp according to NCRP 149.
 
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/Shield_NM_CT/settings_shield_data.png" width="1200" />
 
