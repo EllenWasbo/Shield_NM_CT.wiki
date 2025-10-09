@@ -21,13 +21,14 @@ This is how I prefer running the code. If you are not allowed to create a virtua
 
 Shield_NM_CT require python version 3.11-3.13.
 
-If using PyCharm start a new project / virtual environment. If running the conde cmd.exe in Anaconda, create and activate a new virtual environment:
+If using PyCharm start a new project / virtual environment. If running the conda cmd.exe in Anaconda, create and activate a new virtual environment:
 ```bash
 conda create --name vShield
 conda activate vShield
 ```
-NB - if you are upgrading to v2.1 from v2.0 you should make sure to delete the previous virtual environment (`conda remove --name vShield --all`) to avoid conflict between PyQt5 and PyQt6 (or `pip uninstall PyQt5` when you get the error).
-Verify the python version (3.11-3.13) using `python --version`
+Verify the python version (3.11-3.13) (`python --version`).
+NB - if you are upgrading to v2.1 from v2.0 you should make sure to delete the previous virtual environment (`conda remove --name vShield --all`) to avoid conflict between PyQt5 and PyQt6 or uninstall PyQt5 (`pip uninstall PyQt5`) when/if you get the error.
+
 
 Now when you have an active virtual environment:
 ```bash
