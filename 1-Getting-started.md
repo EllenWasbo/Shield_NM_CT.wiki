@@ -22,7 +22,9 @@ Shield_NM_CT require **python version 3.11-3.13**.
 If using a Python installation with **command window** (cmd.exe or similar):
 * Navigate by cd to the folder where your have the downloaded code-files.
 * Create a virtual environment in this folder: ```python -m venv vShield```
-* Activate the virtual environment with ```vShield\Scripts\activate.bat```(Windows) or ```source vShield/bin/activate```(macOS/Linux)
+* Activate the virtual environment with
+  * Windows: ```vShield\Scripts\activate.bat```
+  * macOS/Linux: ```source vShield/bin/activate```
 * Navigate by cd to the folder above folder src (in the folder with code-files)
 
 If running Python via **Visual Studio Code** (with admin rights to create virtual environment):
