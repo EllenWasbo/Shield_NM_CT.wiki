@@ -6,7 +6,7 @@ WIKIDOC PDFONLY -->
 * [Download and run as python code](#run-python-code)
   * [Create and activate a virtual environment](#create-and-activate-a-virtual-environment)
   * [Install Shield_NM_CT and related packages in the virtual environment](#install-shield_nm_ct-and-related-packages-in-the-virtual-environment)
-  * [Run Shield_NM_CT](#run-shield-nm-ct)
+  * [Run Shield_NM_CT](#run-shield_nm_ct)
 
 ## Exe file
 
